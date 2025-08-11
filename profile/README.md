@@ -16,8 +16,8 @@
 
 
 5. Media Grabber – It can capture streaming videos and audio from many websites for offline use.
-# Advantages:
-# [Click Here to Download Now ](https://lulupc.net/link/   
+# Advantages
+# [Click Here to Download Now ](https://lulupc.net/link/)
 # [Click Here to Download Now ](https://lulupc.net/link/)   
 Faster downloads compared to standard browser downloads.
 
